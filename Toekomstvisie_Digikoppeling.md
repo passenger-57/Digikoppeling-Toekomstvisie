@@ -82,7 +82,7 @@ Geautomatiseerde gegevensuitwisseling tussen informatiesystemen op basis van NEN
 
 Verouderde koppelvlakken moeten worden uitgefaseerd en vervangen daarbij moet overlap in functionaliteit zoveel mogelijk worden voorkomen.
 
--   WUS en ebMS2 worden niet meer doorontwikkeld en kennen een teruglopende ondersteuning vanuit leveranciers en ontwikkelplatforms
+-   WUS en ebMS2 worden niet meer doorontwikkeld en kennen een teruglopende ondersteuning vanuit leveranciers en ontwikkelplatforms en hierdoor stijgende beheerkosten.
 -   WUS en REST-API kennen overlap wat betreft functionaliteit en toepassing (bevragingen/synchrone transacties), REST-API kan gezien worden als vervanger van de WUS standaard
 
 4.2 Themadag 
@@ -92,7 +92,7 @@ Bij de Themadag bleek met name draagvlak voor:
 
 -   Invoeren van ebMS3/AS4 (eDelivery) 
 -   Faciliteren van verschillende standaarden voor gegevensuitwisseling als dat voordelen heeft voor bepaalde toepassingen, architecturen en use cases.
--   Innovatie en gebruik nieuwe standaarden mogelijk maken
+-   Innovatie en gebruik nieuwe standaarden mogelijk maken (BETA-status standaarden als innovatiedeel)
 -   Afspraken maken rond Lifecycle management (Toevoegen en verwijderen van standaarden)
 -   Niet alleen Overheid - Overheid gegevensuitwisseling ondersteunen maar ook Overheid naar Bedrijfsleven
 -   Digikoppeling als "gereedschapskist" met geschikte standaarden voor verschillende architecturen en soorten gegevensuitwisseling
@@ -151,7 +151,7 @@ De volgende architecturen worden ondersteund:
 -   Message Oriented Architecture
 -   Service Oriented Architecture
 -   Event Oriented Architecture
--   AI Model Communication Architecture
+-   AI LLM Model Communication Architecture
 
 Per architectuur worden hieronder de standaarden  weergegeven die zijn opgenomen in Digikoppeling:
 
